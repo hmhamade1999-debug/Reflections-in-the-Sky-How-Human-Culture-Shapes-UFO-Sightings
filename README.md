@@ -10,7 +10,7 @@ This project analyzes decades of UFO sighting reports to uncover how **human beh
 
 UFO sightings have long fascinated both scientists and storytellers. But instead of asking *"Are they real?"*, this project asks:
 
-> **"When, where, and why do humans report UFOs—and how do our holidays, moods, and social context influence what we claim to see?"**
+> **"When, where, and why do humans report UFOs, and how do our holidays, moods, and social context influence what we claim to see?"**
 
 From fireworks on July 4th to the emotional shock of 9/11 or the Y2K millennium bug, our analysis shows that **perception is deeply human**.
 
@@ -24,7 +24,7 @@ From fireworks on July 4th to the emotional shock of 9/11 or the Y2K millennium 
 
 ### Geographic Patterns
 - **81%+** of sightings come from the United States.
-- States like **California, Florida, and Texas** lead—likely due to population, sky visibility, and cultural openness.
+- States like **California, Florida, and Texas** lead, likely due to population, sky visibility, and cultural openness.
 
 ### Descriptive Language
 - Most common words: `"light"`, `"sky"`, `"object"`, `"hovering"`, `"bright"`.
